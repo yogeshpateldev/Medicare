@@ -1,0 +1,173 @@
+[2026-03-01T06:18:46.954Z] ACTION: prediction | USER: 69a3d9e56235ca98b2baf8f4 | IP: ::1 | DETAILS: {"predictionId":"69a3da466235ca98b2baf8f5","diagnosis":"Asthma"}
+[2026-03-01T06:18:51.180Z] ACTION: hospital_search | USER: 69a3d9e56235ca98b2baf8f4 | IP: ::1 | DETAILS: {"resultsCount":0,"hasLocation":true,"specialty":"pulmonology"}
+[2026-03-01T06:18:51.215Z] ACTION: hospital_search | USER: 69a3d9e56235ca98b2baf8f4 | IP: ::1 | DETAILS: {"resultsCount":0,"hasLocation":true,"specialty":"pulmonology"}
+[2026-03-01T06:28:05.461Z] ACTION: hospital_search | USER: 69a3d9e56235ca98b2baf8f4 | IP: ::1 | DETAILS: {"resultsCount":909,"hasLocation":false}
+[2026-03-01T06:28:09.283Z] ACTION: hospital_search | USER: 69a3d9e56235ca98b2baf8f4 | IP: ::1 | DETAILS: {"resultsCount":909,"hasLocation":true}
+[2026-03-01T06:28:33.512Z] ACTION: hospital_search | USER: 69a3d9e56235ca98b2baf8f4 | IP: ::1 | DETAILS: {"resultsCount":909,"hasLocation":true}
+[2026-03-01T06:28:43.435Z] ACTION: hospital_search | USER: 69a3d9e56235ca98b2baf8f4 | IP: ::1 | DETAILS: {"resultsCount":28,"hasLocation":true,"searchTerm":"gand"}
+[2026-03-01T06:28:44.062Z] ACTION: hospital_search | USER: 69a3d9e56235ca98b2baf8f4 | IP: ::1 | DETAILS: {"resultsCount":28,"hasLocation":true,"searchTerm":"gandh"}
+[2026-03-01T06:28:45.795Z] ACTION: hospital_search | USER: 69a3d9e56235ca98b2baf8f4 | IP: ::1 | DETAILS: {"resultsCount":28,"hasLocation":true,"searchTerm":"gandhi"}
+[2026-03-01T06:28:47.421Z] ACTION: hospital_search | USER: 69a3d9e56235ca98b2baf8f4 | IP: ::1 | DETAILS: {"resultsCount":0,"hasLocation":true,"searchTerm":"gandhin"}
+[2026-03-01T06:28:50.445Z] ACTION: hospital_search | USER: 69a3d9e56235ca98b2baf8f4 | IP: ::1 | DETAILS: {"resultsCount":0,"hasLocation":true,"searchTerm":"gandhinagar"}
+[2026-03-01T06:28:51.322Z] ACTION: hospital_search | USER: 69a3d9e56235ca98b2baf8f4 | IP: ::1 | DETAILS: {"resultsCount":0,"hasLocation":true,"searchTerm":"gandhinaga"}
+[2026-03-01T06:28:52.137Z] ACTION: hospital_search | USER: 69a3d9e56235ca98b2baf8f4 | IP: ::1 | DETAILS: {"resultsCount":909,"hasLocation":true}
+[2026-03-08T07:50:36.474Z] ACTION: login | USER: 69803efbdc82170f72618e28 | IP: ::1 | DETAILS: {"email":"xyz@gmail.com"}
+[2026-03-11T06:56:22.195Z] ACTION: login | USER: 69803efbdc82170f72618e28 | IP: ::1 | DETAILS: {"email":"xyz@gmail.com"}
+[2026-03-11T06:58:21.487Z] ACTION: prediction | USER: 69803efbdc82170f72618e28 | IP: ::1 | DETAILS: {"predictionId":"69b1128d60c33293b4ec3019","diagnosis":"Asthma"}
+[2026-03-11T06:58:27.145Z] ACTION: hospital_search | USER: 69803efbdc82170f72618e28 | IP: ::1 | DETAILS: {"resultsCount":1,"hasLocation":false,"specialty":"pulmonology"}
+[2026-03-11T06:58:27.332Z] ACTION: hospital_search | USER: 69803efbdc82170f72618e28 | IP: ::1 | DETAILS: {"resultsCount":1,"hasLocation":false,"specialty":"pulmonology"}
+[2026-03-11T07:08:48.105Z] ACTION: prediction | USER: 69803efbdc82170f72618e28 | IP: ::1 | DETAILS: {"predictionId":"69b1150060c33293b4ec301d","diagnosis":"Common Cold"}
+[2026-03-11T07:08:53.515Z] ACTION: hospital_search | USER: 69803efbdc82170f72618e28 | IP: ::1 | DETAILS: {"resultsCount":0,"hasLocation":false,"specialty":"general practitioner"}
+[2026-03-11T07:08:53.663Z] ACTION: hospital_search | USER: 69803efbdc82170f72618e28 | IP: ::1 | DETAILS: {"resultsCount":0,"hasLocation":false,"specialty":"general practitioner"}
+[2026-03-11T07:15:09.329Z] ACTION: login | USER: 6990060425bd55866c7cd1a8 | IP: ::1 | DETAILS: {"email":"harsh@gmail.com"}
+[2026-03-11T07:16:17.356Z] ACTION: prediction | USER: 6990060425bd55866c7cd1a8 | IP: ::1 | DETAILS: {"predictionId":"69b116c12da1feb53f2ba4bb","diagnosis":"Common Cold"}
+[2026-03-11T07:16:21.725Z] ACTION: hospital_search | USER: 6990060425bd55866c7cd1a8 | IP: ::1 | DETAILS: {"resultsCount":0,"hasLocation":false,"specialty":"general practitioner"}
+[2026-03-11T07:16:21.788Z] ACTION: hospital_search | USER: 6990060425bd55866c7cd1a8 | IP: ::1 | DETAILS: {"resultsCount":0,"hasLocation":false,"specialty":"general practitioner"}
+[2026-03-11T07:20:27.606Z] ACTION: hospital_search | USER: 6990060425bd55866c7cd1a8 | IP: ::1 | DETAILS: {"resultsCount":0,"hasLocation":false,"specialty":"general practitioner"}
+[2026-03-11T07:23:14.220Z] ACTION: login | USER: 697c8b4c39b9dfbe2e44783d | IP: ::1 | DETAILS: {"email":"abc@gmail.com"}
+[2026-03-11T07:24:08.647Z] ACTION: prediction | USER: 697c8b4c39b9dfbe2e44783d | IP: ::1 | DETAILS: {"predictionId":"69b11898d6b062f133a4dc74","diagnosis":"Hypertension"}
+[2026-03-11T07:24:13.375Z] ACTION: hospital_search | USER: 697c8b4c39b9dfbe2e44783d | IP: ::1 | DETAILS: {"resultsCount":199,"hasLocation":false,"specialty":"cardiology"}
+[2026-03-11T07:24:13.444Z] ACTION: hospital_search | USER: 697c8b4c39b9dfbe2e44783d | IP: ::1 | DETAILS: {"resultsCount":199,"hasLocation":false,"specialty":"cardiology"}
+[2026-03-11T07:25:19.504Z] ACTION: hospital_search | USER: 697c8b4c39b9dfbe2e44783d | IP: ::1 | DETAILS: {"resultsCount":1008,"hasLocation":true}
+[2026-03-11T07:26:28.455Z] ACTION: prediction | USER: 697c8b4c39b9dfbe2e44783d | IP: ::1 | DETAILS: {"predictionId":"69b11924d6b062f133a4dc79","diagnosis":"Gastric Reflux (GERD)"}
+[2026-03-11T07:26:32.899Z] ACTION: hospital_search | USER: 697c8b4c39b9dfbe2e44783d | IP: ::1 | DETAILS: {"resultsCount":476,"hasLocation":true,"specialty":"ent"}
+[2026-03-11T07:26:33.070Z] ACTION: hospital_search | USER: 697c8b4c39b9dfbe2e44783d | IP: ::1 | DETAILS: {"resultsCount":476,"hasLocation":true,"specialty":"ent"}
+[2026-03-13T04:40:47.298Z] ACTION: prediction | USER: 69b394783d2dc6746fe973a3 | IP: ::1 | DETAILS: {"predictionId":"69b3954f3d2dc6746fe973a4","diagnosis":"Gastroenteritis"}
+[2026-03-13T04:40:52.570Z] ACTION: hospital_search | USER: 69b394783d2dc6746fe973a3 | IP: ::1 | DETAILS: {"resultsCount":476,"hasLocation":false,"specialty":"ent"}
+[2026-03-13T04:40:52.618Z] ACTION: hospital_search | USER: 69b394783d2dc6746fe973a3 | IP: ::1 | DETAILS: {"resultsCount":476,"hasLocation":false,"specialty":"ent"}
+[2026-03-13T05:02:13.826Z] ACTION: hospital_search | USER: 69b394783d2dc6746fe973a3 | IP: ::1 | DETAILS: {"resultsCount":1008,"hasLocation":true}
+[2026-03-13T08:15:01.791Z] ACTION: hospital_search | USER: 69b394783d2dc6746fe973a3 | IP: ::1 | DETAILS: {"resultsCount":1008,"hasLocation":true}
+[2026-03-13T08:15:18.707Z] ACTION: hospital_search | USER: 69b394783d2dc6746fe973a3 | IP: ::1 | DETAILS: {"resultsCount":229,"hasLocation":true,"specialty":"Paediatric Medical Management"}
+[2026-03-13T08:15:22.803Z] ACTION: hospital_search | USER: 69b394783d2dc6746fe973a3 | IP: ::1 | DETAILS: {"resultsCount":379,"hasLocation":true,"specialty":"Paediatric Medical Management,Cardiology"}
+[2026-03-13T08:15:26.512Z] ACTION: hospital_search | USER: 69b394783d2dc6746fe973a3 | IP: ::1 | DETAILS: {"resultsCount":229,"hasLocation":true,"specialty":"Paediatric Medical Management"}
+[2026-03-13T08:15:27.585Z] ACTION: hospital_search | USER: 69b394783d2dc6746fe973a3 | IP: ::1 | DETAILS: {"resultsCount":1008,"hasLocation":true}
+[2026-03-13T08:17:29.134Z] ACTION: prediction | USER: 69b394783d2dc6746fe973a3 | IP: ::1 | DETAILS: {"predictionId":"69b3c8198587504b0904257f","diagnosis":"Common Cold"}
+[2026-03-13T08:17:34.323Z] ACTION: hospital_search | USER: 69b394783d2dc6746fe973a3 | IP: ::1 | DETAILS: {"resultsCount":0,"hasLocation":true,"specialty":"general practitioner"}
+[2026-03-13T08:17:34.452Z] ACTION: hospital_search | USER: 69b394783d2dc6746fe973a3 | IP: ::1 | DETAILS: {"resultsCount":0,"hasLocation":true,"specialty":"general practitioner"}
+[2026-03-13T08:17:54.524Z] ACTION: hospital_search | USER: 69b394783d2dc6746fe973a3 | IP: ::1 | DETAILS: {"resultsCount":1008,"hasLocation":true}
+[2026-03-13T08:20:05.949Z] ACTION: prediction | USER: 69b394783d2dc6746fe973a3 | IP: ::1 | DETAILS: {"predictionId":"69b3c8b58587504b09042584","diagnosis":"Viral Fever"}
+[2026-03-13T08:20:10.176Z] ACTION: hospital_search | USER: 69b394783d2dc6746fe973a3 | IP: ::1 | DETAILS: {"resultsCount":0,"hasLocation":true,"specialty":"general practitioner"}
+[2026-03-13T08:20:10.245Z] ACTION: hospital_search | USER: 69b394783d2dc6746fe973a3 | IP: ::1 | DETAILS: {"resultsCount":0,"hasLocation":true,"specialty":"general practitioner"}
+[2026-03-13T09:10:57.430Z] ACTION: logout | USER: 69b394783d2dc6746fe973a3 | IP: ::1 | DETAILS: {}
+[2026-03-13T09:11:37.340Z] ACTION: login | USER: 69803efbdc82170f72618e28 | IP: ::1 | DETAILS: {"email":"xyz@gmail.com"}
+[2026-03-13T09:12:02.865Z] ACTION: hospital_search | USER: 69803efbdc82170f72618e28 | IP: ::1 | DETAILS: {"resultsCount":1008,"hasLocation":false}
+[2026-03-13T09:13:59.145Z] ACTION: logout | USER: 69803efbdc82170f72618e28 | IP: ::1 | DETAILS: {}
+[2026-03-13T09:18:04.017Z] ACTION: login | USER: 697ca84debb52c95891d8c89 | IP: ::1 | DETAILS: {"email":"admin@medicare.ai"}
+[2026-03-13T09:18:36.656Z] ACTION: logout | USER: 697ca84debb52c95891d8c89 | IP: ::1 | DETAILS: {}
+[2026-03-13T09:18:54.429Z] ACTION: login | USER: 6990060425bd55866c7cd1a8 | IP: ::1 | DETAILS: {"email":"harsh@gmail.com"}
+[2026-03-13T09:19:19.004Z] ACTION: hospital_search | USER: 6990060425bd55866c7cd1a8 | IP: ::1 | DETAILS: {"resultsCount":1008,"hasLocation":true}
+[2026-03-13T09:19:43.129Z] ACTION: hospital_search | USER: 6990060425bd55866c7cd1a8 | IP: ::1 | DETAILS: {"resultsCount":4,"hasLocation":true,"searchTerm":"apollo"}
+[2026-03-13T09:19:51.245Z] ACTION: hospital_search | USER: 6990060425bd55866c7cd1a8 | IP: ::1 | DETAILS: {"resultsCount":1008,"hasLocation":true}
+[2026-03-13T09:19:52.438Z] ACTION: hospital_search | USER: 6990060425bd55866c7cd1a8 | IP: ::1 | DETAILS: {"resultsCount":3,"hasLocation":true,"searchTerm":"zy"}
+[2026-03-13T09:19:53.494Z] ACTION: hospital_search | USER: 6990060425bd55866c7cd1a8 | IP: ::1 | DETAILS: {"resultsCount":3,"hasLocation":true,"searchTerm":"zydus"}
+[2026-03-13T09:20:00.131Z] ACTION: hospital_search | USER: 6990060425bd55866c7cd1a8 | IP: ::1 | DETAILS: {"resultsCount":3,"hasLocation":true,"searchTerm":"zydu"}
+[2026-03-13T09:20:00.827Z] ACTION: hospital_search | USER: 6990060425bd55866c7cd1a8 | IP: ::1 | DETAILS: {"resultsCount":1008,"hasLocation":true}
+[2026-03-13T09:35:08.412Z] ACTION: hospital_search | USER: 6990060425bd55866c7cd1a8 | IP: ::1 | DETAILS: {"resultsCount":1008,"hasLocation":true}
+[2026-03-13T09:38:33.063Z] ACTION: prediction | USER: 6990060425bd55866c7cd1a8 | IP: ::1 | DETAILS: {"predictionId":"69b3db198587504b09042597","diagnosis":"Common Cold"}
+[2026-03-13T09:38:37.663Z] ACTION: hospital_search | USER: 6990060425bd55866c7cd1a8 | IP: ::1 | DETAILS: {"resultsCount":0,"hasLocation":true,"specialty":"general practitioner"}
+[2026-03-13T09:38:37.703Z] ACTION: hospital_search | USER: 6990060425bd55866c7cd1a8 | IP: ::1 | DETAILS: {"resultsCount":0,"hasLocation":true,"specialty":"general practitioner"}
+[2026-03-15T05:44:29.979Z] ACTION: login | USER: 69803efbdc82170f72618e28 | IP: ::1 | DETAILS: {"email":"xyz@gmail.com"}
+[2026-03-15T05:44:41.143Z] ACTION: hospital_search | USER: 69803efbdc82170f72618e28 | IP: ::1 | DETAILS: {"resultsCount":1008,"hasLocation":false}
+[2026-03-15T05:44:41.518Z] ACTION: hospital_search | USER: 69803efbdc82170f72618e28 | IP: ::1 | DETAILS: {"resultsCount":1008,"hasLocation":false}
+[2026-03-15T06:00:18.165Z] ACTION: hospital_search | USER: 69803efbdc82170f72618e28 | IP: ::1 | DETAILS: {"resultsCount":1008,"hasLocation":true}
+[2026-03-15T06:00:18.494Z] ACTION: hospital_search | USER: 69803efbdc82170f72618e28 | IP: ::1 | DETAILS: {"resultsCount":1008,"hasLocation":true}
+[2026-03-15T06:00:30.554Z] ACTION: hospital_search | USER: 69803efbdc82170f72618e28 | IP: ::1 | DETAILS: {"resultsCount":1008,"hasLocation":true}
+[2026-03-15T06:05:29.931Z] ACTION: hospital_search | USER: 69803efbdc82170f72618e28 | IP: ::1 | DETAILS: {"resultsCount":1008,"hasLocation":true}
+[2026-03-15T06:05:30.452Z] ACTION: hospital_search | USER: 69803efbdc82170f72618e28 | IP: ::1 | DETAILS: {"resultsCount":1008,"hasLocation":true}
+[2026-03-15T06:05:39.612Z] ACTION: hospital_search | USER: 69803efbdc82170f72618e28 | IP: ::1 | DETAILS: {"resultsCount":1008,"hasLocation":true}
+[2026-03-15T08:38:12.497Z] ACTION: emergency | USER: anonymous | IP: ::1 | DETAILS: {"emergencyType":"Other","latitude":23.246036644065583,"longitude":72.64796836461612}
+[2026-03-15T09:13:58.394Z] ACTION: hospital_search | USER: 69b6782da62eea4f35febc74 | IP: ::1 | DETAILS: {"resultsCount":1008,"hasLocation":true}
+[2026-03-15T09:14:44.066Z] ACTION: emergency | USER: 69b6782da62eea4f35febc74 | IP: ::1 | DETAILS: {"emergencyType":"Other","latitude":23.246075672526867,"longitude":72.64786537532716}
+[2026-03-15T09:15:56.299Z] ACTION: profile_update | USER: 69b6782da62eea4f35febc74 | IP: ::1 | DETAILS: {"fields":["name","phone"]}
+[2026-03-15T09:22:48.938Z] ACTION: prediction | USER: 69b6782da62eea4f35febc74 | IP: ::1 | DETAILS: {"predictionId":"69b67a68a62eea4f35febc7a","diagnosis":"Migraine"}
+[2026-03-15T09:22:53.334Z] ACTION: hospital_search | USER: 69b6782da62eea4f35febc74 | IP: ::1 | DETAILS: {"resultsCount":6,"hasLocation":true,"specialty":"neurology"}
+[2026-03-15T09:22:53.389Z] ACTION: hospital_search | USER: 69b6782da62eea4f35febc74 | IP: ::1 | DETAILS: {"resultsCount":6,"hasLocation":true,"specialty":"neurology"}
+[2026-03-15T09:31:32.688Z] ACTION: logout | USER: 69b6782da62eea4f35febc74 | IP: ::1 | DETAILS: {}
+[2026-03-15T09:34:15.057Z] ACTION: emergency | USER: 69b67a35a62eea4f35febc79 | IP: ::1 | DETAILS: {"emergencyType":"Other","latitude":23.246091115940118,"longitude":72.64786143097558}
+[2026-03-15T09:41:39.223Z] ACTION: login | USER: 69b6782da62eea4f35febc74 | IP: ::1 | DETAILS: {"email":"extravagant.203@gmail.com"}
+[2026-03-15T09:49:53.450Z] ACTION: emergency | USER: 69b67a35a62eea4f35febc79 | IP: ::1 | DETAILS: {"emergencyType":"Severe Pain","latitude":23.246035214184634,"longitude":72.64793790283386}
+[2026-03-15T10:11:50.156Z] ACTION: emergency | USER: 69b67a35a62eea4f35febc79 | IP: ::1 | DETAILS: {"emergencyType":"Other","latitude":23.24605713680786,"longitude":72.64797776442941}
+[2026-03-15T10:24:11.014Z] ACTION: hospital_search | USER: 69b67a35a62eea4f35febc79 | IP: ::1 | DETAILS: {"resultsCount":1008,"hasLocation":false}
+[2026-03-20T13:04:08.713Z] ACTION: hospital_search | USER: 69b67a35a62eea4f35febc79 | IP: ::1 | DETAILS: {"resultsCount":1008,"hasLocation":false}
+[2026-03-20T13:04:29.241Z] ACTION: logout | USER: 69b67a35a62eea4f35febc79 | IP: ::1 | DETAILS: {}
+[2026-03-20T13:09:41.362Z] ACTION: login | USER: 697ca84debb52c95891d8c89 | IP: ::1 | DETAILS: {"email":"admin@medicare.ai"}
+[2026-03-20T13:10:00.050Z] ACTION: login | USER: 69806ee9529a332d63e7a407 | IP: ::1 | DETAILS: {"email":"man@gmail.com"}
+[2026-03-20T13:10:25.662Z] ACTION: hospital_search | USER: 69806ee9529a332d63e7a407 | IP: ::1 | DETAILS: {"resultsCount":1008,"hasLocation":false}
+[2026-03-20T13:10:26.288Z] ACTION: hospital_search | USER: 69806ee9529a332d63e7a407 | IP: ::1 | DETAILS: {"resultsCount":1008,"hasLocation":false}
+[2026-03-20T13:11:29.366Z] ACTION: prediction | USER: 69806ee9529a332d63e7a407 | IP: ::1 | DETAILS: {"predictionId":"69bd47818d3af7055ab0a70b","diagnosis":"Gastric Reflux (GERD)"}
+[2026-03-20T13:11:34.528Z] ACTION: hospital_search | USER: 69806ee9529a332d63e7a407 | IP: ::1 | DETAILS: {"resultsCount":476,"hasLocation":false,"specialty":"ent"}
+[2026-03-20T13:11:34.574Z] ACTION: hospital_search | USER: 69806ee9529a332d63e7a407 | IP: ::1 | DETAILS: {"resultsCount":476,"hasLocation":false,"specialty":"ent"}
+[2026-03-20T13:14:05.149Z] ACTION: emergency | USER: 69806ee9529a332d63e7a407 | IP: ::1 | DETAILS: {"emergencyType":"Accident / Trauma","latitude":23.246016100190722,"longitude":72.64803956377244}
+[2026-03-20T13:14:19.773Z] ACTION: hospital_search | USER: 69806ee9529a332d63e7a407 | IP: ::1 | DETAILS: {"resultsCount":1008,"hasLocation":false}
+[2026-03-20T13:14:20.635Z] ACTION: hospital_search | USER: 69806ee9529a332d63e7a407 | IP: ::1 | DETAILS: {"resultsCount":1008,"hasLocation":false}
+[2026-03-24T05:43:03.244Z] ACTION: prediction | USER: 69c2242c3aa056e56e0d3ca1 | IP: ::1 | DETAILS: {"predictionId":"69c224673aa056e56e0d3ca2","diagnosis":"Migraine"}
+[2026-03-24T05:43:08.422Z] ACTION: hospital_search | USER: 69c2242c3aa056e56e0d3ca1 | IP: ::1 | DETAILS: {"resultsCount":6,"hasLocation":false,"specialty":"neurology"}
+[2026-03-24T05:43:08.483Z] ACTION: hospital_search | USER: 69c2242c3aa056e56e0d3ca1 | IP: ::1 | DETAILS: {"resultsCount":6,"hasLocation":false,"specialty":"neurology"}
+[2026-03-24T05:46:04.015Z] ACTION: hospital_search | USER: 69c2242c3aa056e56e0d3ca1 | IP: ::1 | DETAILS: {"resultsCount":6,"hasLocation":true,"specialty":"neurology"}
+[2026-03-24T05:48:35.103Z] ACTION: hospital_search | USER: 69c2242c3aa056e56e0d3ca1 | IP: ::1 | DETAILS: {"resultsCount":6,"hasLocation":true,"specialty":"neurology"}
+[2026-03-24T05:51:01.825Z] ACTION: hospital_search | USER: 69c2242c3aa056e56e0d3ca1 | IP: ::1 | DETAILS: {"resultsCount":6,"hasLocation":true,"specialty":"neurology"}
+[2026-03-24T05:52:04.845Z] ACTION: hospital_search | USER: 69c2242c3aa056e56e0d3ca1 | IP: ::1 | DETAILS: {"resultsCount":6,"hasLocation":true,"specialty":"neurology"}
+[2026-03-24T05:52:54.417Z] ACTION: prediction | USER: 69c2242c3aa056e56e0d3ca1 | IP: ::1 | DETAILS: {"predictionId":"69c226b604d3aa1860f40a1d","diagnosis":"Irritable Bowel Syndrome (IBS)"}
+[2026-03-24T05:52:58.953Z] ACTION: hospital_search | USER: 69c2242c3aa056e56e0d3ca1 | IP: ::1 | DETAILS: {"resultsCount":476,"hasLocation":true,"specialty":"ent"}
+[2026-03-24T05:52:59.081Z] ACTION: hospital_search | USER: 69c2242c3aa056e56e0d3ca1 | IP: ::1 | DETAILS: {"resultsCount":476,"hasLocation":true,"specialty":"ent"}
+[2026-03-24T05:56:32.450Z] ACTION: hospital_search | USER: 69c2242c3aa056e56e0d3ca1 | IP: ::1 | DETAILS: {"resultsCount":476,"hasLocation":true,"specialty":"ent"}
+[2026-03-24T05:56:54.668Z] ACTION: hospital_search | USER: 69c2242c3aa056e56e0d3ca1 | IP: ::1 | DETAILS: {"resultsCount":476,"hasLocation":true,"specialty":"ent"}
+[2026-03-24T05:57:41.168Z] ACTION: hospital_search | USER: 69c2242c3aa056e56e0d3ca1 | IP: ::1 | DETAILS: {"resultsCount":476,"hasLocation":true,"specialty":"ent"}
+[2026-03-24T06:03:03.275Z] ACTION: hospital_search | USER: 69c2242c3aa056e56e0d3ca1 | IP: ::1 | DETAILS: {"resultsCount":1008,"hasLocation":true}
+[2026-03-24T06:03:25.161Z] ACTION: hospital_search | USER: 69c2242c3aa056e56e0d3ca1 | IP: ::1 | DETAILS: {"resultsCount":286,"hasLocation":true,"specialty":"Neo natal care Packages"}
+[2026-03-24T06:03:34.436Z] ACTION: hospital_search | USER: 69c2242c3aa056e56e0d3ca1 | IP: ::1 | DETAILS: {"resultsCount":1008,"hasLocation":true}
+[2026-03-24T06:03:37.477Z] ACTION: hospital_search | USER: 69c2242c3aa056e56e0d3ca1 | IP: ::1 | DETAILS: {"resultsCount":1008,"hasLocation":false}
+[2026-03-24T06:03:37.735Z] ACTION: hospital_search | USER: 69c2242c3aa056e56e0d3ca1 | IP: ::1 | DETAILS: {"resultsCount":1008,"hasLocation":false}
+[2026-03-24T06:19:15.673Z] ACTION: emergency | USER: 69c2242c3aa056e56e0d3ca1 | IP: ::1 | DETAILS: {"emergencyType":"Other","latitude":23.24613412846259,"longitude":72.64782844997785}
+[2026-03-24T08:01:32.873Z] ACTION: login | USER: 69c2242c3aa056e56e0d3ca1 | IP: ::1 | DETAILS: {"email":"1223@gmail.com"}
+[2026-03-24T08:02:30.337Z] ACTION: prediction | USER: 69c2242c3aa056e56e0d3ca1 | IP: ::1 | DETAILS: {"predictionId":"69c24516906c4f6c31d26f5e","diagnosis":"Hypertension"}
+[2026-03-24T08:02:35.792Z] ACTION: hospital_search | USER: 69c2242c3aa056e56e0d3ca1 | IP: ::1 | DETAILS: {"resultsCount":199,"hasLocation":false,"specialty":"cardiology"}
+[2026-03-24T08:02:36.472Z] ACTION: hospital_search | USER: 69c2242c3aa056e56e0d3ca1 | IP: ::1 | DETAILS: {"resultsCount":199,"hasLocation":false,"specialty":"cardiology"}
+[2026-03-24T08:08:26.056Z] ACTION: hospital_search | USER: 69c2242c3aa056e56e0d3ca1 | IP: ::1 | DETAILS: {"resultsCount":199,"hasLocation":true,"specialty":"cardiology"}
+[2026-03-24T08:25:56.782Z] ACTION: login | USER: 69c2242c3aa056e56e0d3ca1 | IP: ::1 | DETAILS: {"email":"1223@gmail.com"}
+[2026-03-24T08:26:49.733Z] ACTION: prediction | USER: 69c2242c3aa056e56e0d3ca1 | IP: ::1 | DETAILS: {"predictionId":"69c24ac96b2fab40f851a34e","diagnosis":"Irritable Bowel Syndrome"}
+[2026-03-24T08:26:55.399Z] ACTION: hospital_search | USER: 69c2242c3aa056e56e0d3ca1 | IP: ::1 | DETAILS: {"resultsCount":476,"hasLocation":false,"specialty":"ent"}
+[2026-03-24T08:26:55.794Z] ACTION: hospital_search | USER: 69c2242c3aa056e56e0d3ca1 | IP: ::1 | DETAILS: {"resultsCount":476,"hasLocation":false,"specialty":"ent"}
+[2026-04-02T11:41:13.572Z] ACTION: emergency | USER: anonymous | IP: 127.0.0.1 | DETAILS: {"emergencyType":"Other","latitude":23.246033029610686,"longitude":72.64795862015424}
+[2026-04-02T11:49:59.386Z] ACTION: login | USER: 69c2242c3aa056e56e0d3ca1 | IP: 127.0.0.1 | DETAILS: {"email":"1223@gmail.com"}
+[2026-04-02T11:50:20.816Z] ACTION: logout | USER: 69c2242c3aa056e56e0d3ca1 | IP: 127.0.0.1 | DETAILS: {}
+[2026-04-02T11:52:44.786Z] ACTION: login | USER: 698ab98ca0552a87baef8c5a | IP: 127.0.0.1 | DETAILS: {"email":"damon@gmail.com"}
+[2026-04-02T11:53:03.361Z] ACTION: profile_update | USER: 698ab98ca0552a87baef8c5a | IP: 127.0.0.1 | DETAILS: {"fields":["name","phone"]}
+[2026-04-02T11:54:33.024Z] ACTION: profile_update | USER: 698ab98ca0552a87baef8c5a | IP: 127.0.0.1 | DETAILS: {"fields":["name","phone","age","gender"]}
+[2026-04-02T11:55:00.845Z] ACTION: prediction | USER: 698ab98ca0552a87baef8c5a | IP: 127.0.0.1 | DETAILS: {"predictionId":"69ce5914aeaceba215d338b5","diagnosis":"Tension Headache"}
+[2026-04-02T11:55:05.995Z] ACTION: hospital_search | USER: 698ab98ca0552a87baef8c5a | IP: 127.0.0.1 | DETAILS: {"resultsCount":6,"hasLocation":false,"specialty":"neurology"}
+[2026-04-02T11:55:06.094Z] ACTION: hospital_search | USER: 698ab98ca0552a87baef8c5a | IP: 127.0.0.1 | DETAILS: {"resultsCount":6,"hasLocation":false,"specialty":"neurology"}
+[2026-04-02T11:55:51.692Z] ACTION: hospital_search | USER: 698ab98ca0552a87baef8c5a | IP: 127.0.0.1 | DETAILS: {"resultsCount":1008,"hasLocation":false}
+[2026-04-02T11:55:51.943Z] ACTION: hospital_search | USER: 698ab98ca0552a87baef8c5a | IP: 127.0.0.1 | DETAILS: {"resultsCount":1008,"hasLocation":false}
+[2026-04-02T11:57:13.352Z] ACTION: hospital_search | USER: 698ab98ca0552a87baef8c5a | IP: 127.0.0.1 | DETAILS: {"resultsCount":1008,"hasLocation":false}
+[2026-04-02T11:57:13.659Z] ACTION: hospital_search | USER: 698ab98ca0552a87baef8c5a | IP: 127.0.0.1 | DETAILS: {"resultsCount":1008,"hasLocation":false}
+[2026-04-02T11:59:32.655Z] ACTION: hospital_search | USER: 698ab98ca0552a87baef8c5a | IP: 127.0.0.1 | DETAILS: {"resultsCount":1008,"hasLocation":false}
+[2026-04-02T12:01:11.621Z] ACTION: hospital_search | USER: 698ab98ca0552a87baef8c5a | IP: 127.0.0.1 | DETAILS: {"resultsCount":1008,"hasLocation":true}
+[2026-04-02T12:03:12.477Z] ACTION: logout | USER: 698ab98ca0552a87baef8c5a | IP: 127.0.0.1 | DETAILS: {}
+[2026-04-02T12:03:34.069Z] ACTION: login | USER: 697ca84debb52c95891d8c89 | IP: 127.0.0.1 | DETAILS: {"email":"admin@medicare.ai"}
+[2026-04-02T12:04:08.317Z] ACTION: hospital_search | USER: 697ca84debb52c95891d8c89 | IP: 127.0.0.1 | DETAILS: {"resultsCount":1008,"hasLocation":false}
+[2026-04-02T12:04:08.609Z] ACTION: hospital_search | USER: 697ca84debb52c95891d8c89 | IP: 127.0.0.1 | DETAILS: {"resultsCount":1008,"hasLocation":false}
+[2026-04-02T12:06:44.588Z] ACTION: hospital_search | USER: 697ca84debb52c95891d8c89 | IP: 127.0.0.1 | DETAILS: {"resultsCount":1008,"hasLocation":false}
+[2026-04-02T12:06:48.187Z] ACTION: logout | USER: 697ca84debb52c95891d8c89 | IP: 127.0.0.1 | DETAILS: {}
+[2026-04-02T12:07:00.502Z] ACTION: login | USER: 698ab98ca0552a87baef8c5a | IP: 127.0.0.1 | DETAILS: {"email":"damon@gmail.com"}
+[2026-04-02T12:07:20.045Z] ACTION: hospital_search | USER: 698ab98ca0552a87baef8c5a | IP: 127.0.0.1 | DETAILS: {"resultsCount":1008,"hasLocation":false}
+[2026-04-02T12:08:00.497Z] ACTION: login | USER: 69c2242c3aa056e56e0d3ca1 | IP: 127.0.0.1 | DETAILS: {"email":"1223@gmail.com"}
+[2026-04-02T12:09:32.763Z] ACTION: hospital_search | USER: 698ab98ca0552a87baef8c5a | IP: 127.0.0.1 | DETAILS: {"resultsCount":1008,"hasLocation":false}
+[2026-04-02T12:09:32.971Z] ACTION: hospital_search | USER: 698ab98ca0552a87baef8c5a | IP: 127.0.0.1 | DETAILS: {"resultsCount":1008,"hasLocation":false}
+[2026-04-02T12:09:42.427Z] ACTION: hospital_search | USER: 698ab98ca0552a87baef8c5a | IP: 127.0.0.1 | DETAILS: {"resultsCount":1008,"hasLocation":false}
+[2026-04-02T12:09:42.677Z] ACTION: hospital_search | USER: 698ab98ca0552a87baef8c5a | IP: 127.0.0.1 | DETAILS: {"resultsCount":1008,"hasLocation":false}
+[2026-04-02T12:12:56.417Z] ACTION: login | USER: 697ca84debb52c95891d8c89 | IP: 127.0.0.1 | DETAILS: {"email":"admin@medicare.ai"}
+[2026-04-08T03:53:19.137Z] ACTION: emergency | USER: anonymous | IP: 127.0.0.1 | DETAILS: {"emergencyType":"Other","latitude":23.245973060949684,"longitude":72.64807559174918}
+[2026-04-08T03:54:59.416Z] ACTION: login | USER: 698ab98ca0552a87baef8c5a | IP: 127.0.0.1 | DETAILS: {"email":"damon@gmail.com"}
+[2026-04-15T09:58:11.974Z] ACTION: profile_update | USER: 69df610806b53ca6bf721322 | IP: 127.0.0.1 | DETAILS: {"fields":["name","phone","age","gender"]}
+[2026-04-15T09:59:01.056Z] ACTION: prediction | USER: 69df610806b53ca6bf721322 | IP: 127.0.0.1 | DETAILS: {"predictionId":"69df616506b53ca6bf721324","diagnosis":"Adjustment Disorder"}
+[2026-04-15T09:59:05.894Z] ACTION: hospital_search | USER: 69df610806b53ca6bf721322 | IP: 127.0.0.1 | DETAILS: {"resultsCount":0,"hasLocation":true,"specialty":"psychiatry"}
+[2026-04-15T09:59:06.186Z] ACTION: hospital_search | USER: 69df610806b53ca6bf721322 | IP: 127.0.0.1 | DETAILS: {"resultsCount":0,"hasLocation":true,"specialty":"psychiatry"}
+[2026-04-15T10:04:31.696Z] ACTION: emergency | USER: 69df610806b53ca6bf721322 | IP: 127.0.0.1 | DETAILS: {"emergencyType":"Other","latitude":23.246035814636603,"longitude":72.64796574307161}
+[2026-04-19T07:19:19.463Z] ACTION: hospital_search | USER: 69e481eb0e3c508d586238e6 | IP: 127.0.0.1 | DETAILS: {"resultsCount":909,"hasLocation":false}
+[2026-04-19T07:23:52.948Z] ACTION: prediction | USER: 69e481eb0e3c508d586238e6 | IP: 127.0.0.1 | DETAILS: {"predictionId":"69e483080e3c508d586238e8","diagnosis":"Gastroenteritis"}
+[2026-04-19T07:23:53.340Z] ACTION: hospital_search | USER: 69e481eb0e3c508d586238e6 | IP: 127.0.0.1 | DETAILS: {"resultsCount":464,"hasLocation":false,"specialty":"ent"}
+[2026-04-19T07:23:53.382Z] ACTION: hospital_search | USER: 69e481eb0e3c508d586238e6 | IP: 127.0.0.1 | DETAILS: {"resultsCount":464,"hasLocation":false,"specialty":"ent"}
+[2026-04-19T07:25:46.984Z] ACTION: hospital_search | USER: 69e481eb0e3c508d586238e6 | IP: 127.0.0.1 | DETAILS: {"resultsCount":909,"hasLocation":false}
+[2026-04-19T07:26:06.953Z] ACTION: hospital_search | USER: 69e481eb0e3c508d586238e6 | IP: 127.0.0.1 | DETAILS: {"resultsCount":909,"hasLocation":false}
+[2026-04-19T08:01:35.816Z] ACTION: hospital_search | USER: 69e481eb0e3c508d586238e6 | IP: 127.0.0.1 | DETAILS: {"resultsCount":909,"hasLocation":false}
